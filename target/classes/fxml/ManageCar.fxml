@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.dauuniversity.fucar.view.controller.ManageCarController"
+      spacing="15" style="-fx-padding: 20; -fx-background-color: #f9f9f9;">
+
+    <Label text="QUẢN LÝ XE" style="-fx-font-size: 18; -fx-font-weight: bold; -fx-text-fill: #1976d2;"/>
+
+    <!-- MENU NÚT – ĐÃ THÊM NÚT ĐĂNG XUẤT -->
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Button text="Thêm xe" onAction="#addCar" 
+                style="-fx-background-color: #4caf50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button text="Sửa" onAction="#editCar" 
+                style="-fx-background-color: #2196f3; -fx-text-fill: white;"/>
+        <Button text="Xóa" onAction="#deleteCar" 
+                style="-fx-background-color: #f44336; -fx-text-fill: white;"/>
+        <Button text="Làm mới" onAction="#refresh" 
+                style="-fx-background-color: #ff9800; -fx-text-fill: white;"/>
+    </HBox>
+
+    <!-- BẢNG XE -->
+    <TableView fx:id="carTable" prefHeight="450">
+        <columns>
+            <TableColumn fx:id="colSTT" text="STT" prefWidth="50"/>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colName" text="Tên xe" prefWidth="130"/>
+            <TableColumn fx:id="colBrand" text="Hãng" prefWidth="100"/>
+            <TableColumn fx:id="colYear" text="Năm SX" prefWidth="70"/>
+            <TableColumn fx:id="colPrice" text="Giá thuê" prefWidth="100"/>
+            <TableColumn fx:id="colColor" text="Màu" prefWidth="80"/>
+            <TableColumn fx:id="colStatus" text="Trạng thái" prefWidth="90"/>
+            <TableColumn fx:id="colCapacity" text="Số chỗ" prefWidth="70"/>
+            <TableColumn fx:id="colDescription" text="Mô tả" prefWidth="150"/>
+            <TableColumn fx:id="colImportDate" text="Ngày nhập" prefWidth="100"/>
+        </columns>
+    </TableView>
+  </VBox>

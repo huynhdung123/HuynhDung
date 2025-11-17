@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.dauuniversity.fucar.view.controller.CarFormController"
+      spacing="15" alignment="CENTER" style="-fx-padding: 20;">
+
+    <Label text="THÊM / SỬA XE" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Tên xe:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtName" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <!-- ĐÃ XÓA: Hãng (txtBrand) -->
+
+        <Label text="Năm SX:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtModelYear" promptText="2023" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Giá thuê:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtPrice" promptText="1500000" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Màu:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtColor" promptText="Trắng" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Số chỗ:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCapacity" promptText="5" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Mô tả:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtDescription" promptText="Xe mới..." GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <Label text="Ngày nhập:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+        <DatePicker fx:id="dpImportDate" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <Label text="Nhà sản xuất:" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cbProducer" prefWidth="150" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Hủy" onAction="#cancel" style="-fx-background-color: #ccc;"/>
+        <Button text="Lưu" onAction="#save" style="-fx-background-color: #4caf50; -fx-text-fill: white;"/>
+    </HBox>
+</VBox>

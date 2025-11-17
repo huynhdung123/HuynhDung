@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.dauuniversity.fucar.view.controller.CustomerCarController"
+      spacing="15" style="-fx-padding: 20; -fx-background-color: #f4f6f9;">
+
+    <!-- THÔNG TIN KHÁCH HÀNG - GỌN ĐẸP -->
+    <VBox style="-fx-background-color: white; -fx-padding: 18; -fx-border-radius: 12; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 3);">
+        <Label text="THÔNG TIN KHÁCH HÀNG" style="-fx-font-size: 17; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+        <Separator/>
+        <GridPane hgap="20" vgap="9">
+            <columnConstraints>
+                <ColumnConstraints hgrow="NEVER"/>
+                <ColumnConstraints hgrow="ALWAYS"/>
+                <ColumnConstraints hgrow="NEVER"/>
+                <ColumnConstraints hgrow="ALWAYS"/>
+            </columnConstraints>
+
+            <!-- Dòng 1 -->
+            <Label text="ID:"               GridPane.rowIndex="0" GridPane.columnIndex="0" style="-fx-font-weight: bold;"/>
+            <Label fx:id="lblCustomerID"    text="..." GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Label text="Họ tên:"           GridPane.rowIndex="0" GridPane.columnIndex="2" style="-fx-font-weight: bold;"/>
+            <Label fx:id="lblCustomerName"  text="..." GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+            <!-- Dòng 2 -->
+            <Label text="SĐT:"              GridPane.rowIndex="1" GridPane.columnIndex="0" style="-fx-font-weight: bold;"/>
+            <Label fx:id="lblCustomerPhone" text="..." GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            <Label text="Email:"            GridPane.rowIndex="1" GridPane.columnIndex="2" style="-fx-font-weight: bold;"/>
+            <Label fx:id="lblCustomerEmail" text="..." GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+            <!-- Dòng 3 -->
+            <Label text="CMND/CCCD:"        GridPane.rowIndex="2" GridPane.columnIndex="0" style="-fx-font-weight: bold;"/>
+            <Label fx:id="lblCustomerIdentityCard" text="..." GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            <Label text="Ngày sinh:"        GridPane.rowIndex="2" GridPane.columnIndex="2" style="-fx-font-weight: bold;"/>
+            <Label fx:id="lblCustomerBirthday" text="..." GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+            <!-- Dòng 4 -->
+            <Label text="Số GPLX:"          GridPane.rowIndex="3" GridPane.columnIndex="0" style="-fx-font-weight: bold;"/>
+            <Label fx:id="lblCustomerLicenseNumber" text="..." GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+            <Label text="Ngày cấp GPLX:"    GridPane.rowIndex="3" GridPane.columnIndex="2" style="-fx-font-weight: bold;"/>
+            <Label fx:id="lblCustomerLicenseDate" text="..." GridPane.rowIndex="3" GridPane.columnIndex="3"/>
+        </GridPane>
+    </VBox>
+
+    <!-- DANH SÁCH XE -->
+    <Label text="DANH SÁCH XE CHO THUÊ" style="-fx-font-size: 16; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+    <TableView fx:id="carTable" prefHeight="400" style="-fx-background-color: white; -fx-border-radius: 8; -fx-background-radius: 8;">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colName" text="Tên xe" prefWidth="140"/>
+            <TableColumn fx:id="colBrand" text="Hãng" prefWidth="90"/>
+            <TableColumn fx:id="colYear" text="Năm SX" prefWidth="70"/>
+            <TableColumn fx:id="colColor" text="Màu" prefWidth="80"/>
+            <TableColumn fx:id="colPrice" text="Giá thuê/ngày" prefWidth="110"/>
+            <TableColumn fx:id="colSeats" text="Số chỗ" prefWidth="70"/>
+            <TableColumn fx:id="colStatus" text="Trạng thái" prefWidth="100"/>
+            <TableColumn fx:id="colDescription" text="Mô tả" prefWidth="220"/>
+        </columns>
+    </TableView>
+
+    <!-- NÚT CHỨC NĂNG – ĐÃ THÊM NÚT LỊCH SỬ -->
+	<HBox spacing="15" alignment="CENTER_RIGHT" style="-fx-padding: 10 20 0 0;">
+	    <Button text="Xem lịch sử thuê xe" 
+        onAction="#openRentHistory"
+        style="-fx-background-color: #17a2b8; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 12 30; -fx-background-radius: 10; -fx-font-size: 14;">
+    <!-- ĐÃ XÓA HẾT ICON SAI – CHỈ GIỮ TEXT ĐƠN GIẢN, ĐẸP NHẤT, KHÔNG LỖI -->
+	</Button>
+    <Button text="Thuê xe" onAction="#rentCar"
+            style="-fx-background-color: #28a745; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 25; -fx-background-radius: 8;"/>
+    <Button text="Làm mới" onAction="#refresh"
+            style="-fx-background-color: #ffc107; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 25; -fx-background-radius: 8;"/>
+    <Button text="Đăng xuất" onAction="#logout"
+            style="-fx-background-color: #dc3545; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 25; -fx-background-radius: 8;"/>
+</HBox>
+</VBox>

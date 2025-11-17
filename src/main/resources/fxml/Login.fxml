@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" 
+      xmlns:fx="http://javafx.com/fxml" 
+      fx:controller="com.dauuniversity.fucar.view.controller.LoginController"
+      spacing="15" 
+      alignment="CENTER"
+      style="-fx-padding: 30; -fx-background-color: #f0f0f0;">
+      
+    <Label text="FU Car Renting System" 
+           style="-fx-font-size: 24; -fx-font-weight: bold;"/>
+    
+    <TextField fx:id="txtUsername" 
+               promptText="Tên đăng nhập"/>
+               
+    <PasswordField fx:id="txtPassword" 
+                   promptText="Mật khẩu"/>
+                   
+    <Button text="Đăng Nhập" 
+            onAction="#login" 
+            style="-fx-pref-width: 200;"/>
+</VBox>

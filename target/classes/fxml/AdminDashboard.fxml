@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" spacing="40" alignment="CENTER"
+      fx:controller="com.dauuniversity.fucar.view.controller.AdminDashboardController"
+      style="-fx-background-color: linear-gradient(to bottom, #667eea, #764ba2); -fx-padding: 50;">
+
+    <Label text="QUẢN TRỊ HỆ THỐNG FUCar" 
+           style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: white;"/>
+
+    <VBox spacing="30" alignment="CENTER">
+        <HBox spacing="50" alignment="CENTER">
+            <Button text="Quản lý khách hàng" prefWidth="300" prefHeight="120" 
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"
+                    onAction="#openCustomerManagement"/>
+            <Button text="Quản lý xe" prefWidth="300" prefHeight="120" 
+                    style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"
+                    onAction="#openCarManagement"/>
+        </HBox>
+
+        <HBox spacing="50" alignment="CENTER">
+            <Button text="Quản lý hợp đồng" prefWidth="300" prefHeight="120" 
+                    style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"
+                    onAction="#openRentalManagement"/>
+            <Button text="Báo cáo thống kê" prefWidth="300" prefHeight="120" 
+                    style="-fx-background-color: #9C27B0; -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"
+                    onAction="#openReportStatistic"/>
+        </HBox>
+    </VBox>
+
+    <Button text="ĐĂNG XUẤT" prefWidth="250" prefHeight="60"
+            style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"
+            onAction="#logout"/>
+</VBox>

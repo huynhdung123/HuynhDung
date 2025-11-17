@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import java.lang.*?>
+
+
+<VBox xmlns="http://javafx.com/javafx" 
+      xmlns:fx="http://javafx.com/fxml" 
+      spacing="20" 
+      style="-fx-padding: 20; -fx-background-color: #f8f9fa;"
+      fx:controller="com.dauuniversity.fucar.view.controller.RentHistoryController">
+      
+    <Label text="LỊCH SỬ THUÊ XE CỦA BẠN" 
+           style="-fx-font-size: 20; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+    
+    <TableView fx:id="historyTable" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="colRentID" text="Mã HD" prefWidth="80"/>
+            <TableColumn fx:id="colCarName" text="Tên xe" prefWidth="180"/>
+            <TableColumn fx:id="colRentDate" text="Ngày thuê" prefWidth="120"/>
+            <TableColumn fx:id="colReturnDate" text="Ngày trả" prefWidth="120"/>
+            <TableColumn fx:id="colTotal" text="Tổng tiền" prefWidth="120"/>
+            <TableColumn fx:id="colStatus" text="Trạng thái" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <Button text="Đóng" 
+            onAction="#close" 
+            style="-fx-background-color: #dc3545; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 30; -fx-background-radius: 8;"/>
+</VBox>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.dauuniversity.fucar.view.controller.UserManagementController"
+      spacing="15" style="-fx-padding: 20; -fx-background-color: #f9f9f9;">
+
+    <Label text="QUẢN LÝ NGƯỜI DÙNG"
+           style="-fx-font-size: 18; -fx-font-weight: bold; -fx-text-fill: #1976d2;"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Button text="Thêm người dùng" onAction="#addUser"
+                style="-fx-background-color: #4caf50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button text="Sửa" onAction="#editUser"
+                style="-fx-background-color: #2196f3; -fx-text-fill: white;"/>
+        <Button text="Xóa" onAction="#deleteUser"
+                style="-fx-background-color: #f44336; -fx-text-fill: white;"/>
+        <Button text="Làm mới" onAction="#refresh"
+                style="-fx-background-color: #ff9800; -fx-text-fill: white;"/>
+    </HBox>
+
+    <TableView fx:id="userTable" prefHeight="450">
+        <columns>
+            <TableColumn fx:id="colSTT" text="STT" prefWidth="50"/>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colUsername" text="Tên đăng nhập" prefWidth="150"/>
+            <TableColumn fx:id="colFullName" text="Họ tên" prefWidth="180"/>
+            <TableColumn fx:id="colEmail" text="Email" prefWidth="200"/>
+            <TableColumn fx:id="colRole" text="Vai trò" prefWidth="100"/>
+        </columns>
+    </TableView>
+</VBox>
